@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Peta Jogja — Rekomendasi Tempat oleh Satria</title>
+  <meta name="description" content="Kumpulan tempat makan, kopi, WFC, dan wisata di Jogja yang udah dicoba maupun masih masuk wishlist." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <div class="hero-top">
+        <span class="eyebrow">Kurasi Pribadi · Yogyakarta</span>
+        <div class="hero-actions">
+          <button id="btn-random" class="btn btn-secondary" type="button" title="Pilih tempat acak dari filter saat ini">
+            <span class="btn-icon">🎲</span> Acak Tempat
+          </button>
+          <button id="btn-share-wa" class="btn btn-primary" type="button" title="Salin teks rekomendasi siap kirim ke WhatsApp">
+            <span class="btn-icon">📋</span> Salin buat WA
+          </button>
+        </div>
+      </div>
+
+      <h1 class="hero-title">Tempat-tempat di <em>Jogja</em></h1>
+      <p class="hero-subtitle">
+        Daftar tempat yang udah pernah gua datengin &amp; wishlist rekomendasi dari teman atau internet. Tinggal filter sesuai mood, nggak perlu bolak-balik buka Google Maps.
+      </p>
+
+      <div class="stats-row" id="stats-row">
+        <span class="stat-pill"><strong id="stat-total">0</strong> tempat</span>
+        <span class="stat-pill stat-visited"><strong id="stat-visited">0</strong> udah pernah</span>
+        <span class="stat-pill stat-wishlist"><strong id="stat-wishlist">0</strong> wishlist</span>
+        <button id="btn-copy-link" class="link-btn" type="button">🔗 Salin link filter ini</button>
+      </div>
+    </header>
+
+    <section class="controls" aria-label="Filter dan pencarian">
+      <div class="controls-row-top">
+        <div class="search-wrap">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input
+            id="search-input"
+            type="search"
+            placeholder="Cari tempat, catatan, atau tag (misal: WFC, pedas, murah)..."
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="segmented" role="group" aria-label="Status kunjungan">
+          <button class="seg-btn active" data-status="all" type="button">Semua</button>
+          <button class="seg-btn" data-status="visited" type="button">Udah Pernah</button>
+          <button class="seg-btn" data-status="wishlist" type="button">Wishlist</button>
+        </div>
+
+        <div class="view-toggle" role="group" aria-label="Mode tampilan">
+          <button id="view-list-btn" class="view-btn active" type="button">Daftar</button>
+          <button id="view-map-btn" class="view-btn" type="button">Peta</button>
+        </div>
+      </div>
+
+      <div class="controls-row-bottom">
+        <div class="pills-scroll" id="category-pills" role="group" aria-label="Kategori">
+          <button class="pill active" data-cat="all" type="button">Semua Kategori</button>
+          <button class="pill" data-cat="kopi" type="button">☕ Kopi &amp; WFC</button>
+          <button class="pill" data-cat="makan" type="button">🍜 Makan</button>
+          <button class="pill" data-cat="nongkrong" type="button">🍦 Nongkrong</button>
+          <button class="pill" data-cat="wisata" type="button">🌿 Wisata</button>
+          <button class="pill" data-cat="lainnya" type="button">📍 Lainnya</button>
+        </div>
+
+        <div class="selects-group">
+          <div class="select-wrap">
+            <label for="area-select" class="sr-only">Area Jogja</label>
+            <select id="area-select" class="filter-select area-select">
+              <option value="all">Semua Area Jogja</option>
+              <option value="utara">Utara (Sleman / Jakal / Seturan)</option>
+              <option value="kota">Kota / Tengah (Malioboro / Prawirotaman)</option>
+              <option value="selatan">Selatan (Bantul / Imogiri)</option>
+              <option value="barat">Barat (Kulon Progo / Menoreh)</option>
+              <option value="timur">Timur (Gunungkidul / Prambanan)</option>
+            </select>
+          </div>
+
+          <div class="select-wrap">
+            <label for="sort-select" class="sr-only">Urutkan tempat</label>
+            <select id="sort-select" class="filter-select sort-select">
+              <option value="default">Urutan Asli</option>
+              <option value="rating">Rating Tertinggi</option>
+              <option value="name">Nama A–Z</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <main id="main-content">
+      <div class="results-meta" id="results-meta"></div>
+
+      <div id="spots-grid" class="spots-grid" aria-live="polite"></div>
+
+      <div id="map-container" class="map-container hidden">
+        <div id="map"></div>
+        <div id="map-empty" class="map-empty hidden">
+          <div class="map-empty-icon" aria-hidden="true">🗺️</div>
+          <h2 class="map-empty-title">Koordinat peta belum dipin</h2>
+          <p class="map-empty-desc">
+            Tempat yang tampil saat ini belum punya titik koordinat di peta (impor dari daftar Google Maps). Kamu bisa lihat semua rekomendasinya di tampilan Daftar atau buka langsung daftar aslinya di Google Maps.
+          </p>
+          <div class="map-empty-actions">
+            <button id="btn-map-to-list" class="btn btn-secondary" type="button">Kembali ke Daftar</button>
+            <a class="btn btn-primary" href="https://maps.app.goo.gl/vmDHpwVP5GEuQrHj7" target="_blank" rel="noopener noreferrer">Buka Daftar Google Maps ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div id="empty-state" class="empty-state hidden">
+        <p class="empty-title">Nggak ada tempat yang cocok sama filter ini.</p>
+        <p class="empty-desc">Coba ganti kata kunci atau reset filternya dulu.</p>
+        <button id="btn-reset-filters" class="btn btn-secondary" type="button">Reset Semua Filter</button>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>Update list langsung via Telegram Bot · Hosted di Cloudflare Workers + D1</p>
+    </footer>
+  </div>
+
+  <!-- Randomizer Modal -->
+  <div id="random-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="random-modal-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card">
+      <div class="modal-header">
+        <span class="eyebrow">Hasil Acak</span>
+        <button class="modal-close" type="button" data-close-modal aria-label="Tutup">✕</button>
+      </div>
+      <div id="random-modal-body"></div>
+      <div class="modal-footer">
+        <button id="btn-reroll" class="btn btn-secondary" type="button">🎲 Acak Lagi</button>
+        <a id="random-maps-link" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">Buka Google Maps ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>
