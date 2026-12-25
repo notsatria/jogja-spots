@@ -6,11 +6,10 @@ compatibility_date = "2026-01-01"
 directory = "./public"
 binding = "ASSETS"
 
-# Uncomment after running: npx wrangler d1 create jogja-spots-db
-# [[d1_databases]]
-# binding = "DB"
-# database_name = "jogja-spots-db"
-# database_id = "PASTE_YOUR_D1_DATABASE_ID_HERE"
+[[d1_databases]]
+binding = "DB"
+database_name = "jogja-spots-db"
+database_id = "1c5e4fa6-8f42-4b2d-ad85-1df16d3f5ce8"
 
 # Cloudflare Workers AI (gratis di free tier, untuk parse chat Telegram jadi data terstruktur)
 [ai]
