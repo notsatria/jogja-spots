@@ -1,0 +1,17 @@
+{
+  "name": "jogja-spots",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/local-server.mjs",
+    "lint": "node --check src/worker.js && node --check public/app.js && node --check scripts/import-takeout.mjs && node --check scripts/local-server.mjs && node --check scripts/build-satria-list.mjs",
+    "test": "node --test tests/harness.test.mjs",
+    "harness": "npm run lint && npm test",
+    "import:csv": "node scripts/import-takeout.mjs",
+    "cf:dev": "npx wrangler dev",
+    "cf:db:init": "npx wrangler d1 execute jogja-spots-db --remote --file=./schema.sql",
+    "cf:db:seed": "npx wrangler d1 execute jogja-spots-db --remote --file=./seed.sql",
+    "cf:deploy": "npx wrangler deploy"
+  }
+}

@@ -1,0 +1,22 @@
+name = "jogja-spots"
+main = "src/worker.js"
+compatibility_date = "2026-01-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+# Uncomment after running: npx wrangler d1 create jogja-spots-db
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "jogja-spots-db"
+# database_id = "PASTE_YOUR_D1_DATABASE_ID_HERE"
+
+# Cloudflare Workers AI (gratis di free tier, untuk parse chat Telegram jadi data terstruktur)
+[ai]
+binding = "AI"
+
+# Secrets yang diset via `npx wrangler secret put ...`:
+# - TELEGRAM_BOT_TOKEN        (dari @BotFather)
+# - TELEGRAM_ALLOWED_CHAT_ID  (chat ID Telegram kamu sendiri, biar cuma kamu yang bisa nambah)
+# - API_SECRET_TOKEN          (opsional, untuk tambah tempat lewat iOS Shortcut)
