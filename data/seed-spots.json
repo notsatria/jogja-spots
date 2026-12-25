@@ -1,0 +1,1216 @@
+[
+  {
+    "id": 1,
+    "name": "Bakmi Jowo Selokan Mataram",
+    "category": "makan",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Restoran Mie di Jogja.",
+    "tags": [
+      "Restoran Mie"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Bakmi%20Jowo%20Selokan%20Mataram%20Yogyakarta",
+    "rating": "4,4 (356)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 2,
+    "name": "The Rock Burger Timoho",
+    "category": "makan",
+    "area": "kota",
+    "status": "wishlist",
+    "notes": "Restoran Hamburger di Jogja.",
+    "tags": [
+      "Restoran Hamburger"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Rock%20Burger%20Timoho%20Yogyakarta",
+    "rating": "4,2 (2.443)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 3,
+    "name": "Breezy Sipz (Smoothies & Juice), Pakuningratan",
+    "category": "nongkrong",
+    "area": "kota",
+    "status": "wishlist",
+    "notes": "Kedai Jus di Jogja.",
+    "tags": [
+      "Kedai Jus",
+      "Rating Tinggi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Breezy%20Sipz%20(Smoothies%20%26%20Juice)%2C%20Pakuningratan%20Yogyakarta",
+    "rating": "4,9 (276)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 4,
+    "name": "JOKOPI - Jogja",
+    "category": "kopi",
+    "area": "kota",
+    "status": "wishlist",
+    "notes": "Kedai Kopi di Jogja.",
+    "tags": [
+      "Kedai Kopi",
+      "Rating Tinggi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=JOKOPI%20-%20Jogja%20Yogyakarta",
+    "rating": "4,8 (1.461)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 5,
+    "name": "Izoora Perfume & Cosmetic Jl. Solo",
+    "category": "lainnya",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Toko Parfum di Jogja.",
+    "tags": [
+      "Toko Parfum",
+      "Rating Tinggi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Izoora%20Perfume%20%26%20Cosmetic%20Jl.%20Solo%20Yogyakarta",
+    "rating": "5,0 (1.414)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 6,
+    "name": "Tokyo Rock Jogja",
+    "category": "makan",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Restoran Jepang di Jogja.",
+    "tags": [
+      "Restoran Jepang",
+      "Rating Tinggi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Rock%20Jogja%20Yogyakarta",
+    "rating": "4,8 (5.663)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 7,
+    "name": "Ailen Coffee | Micro Roastery",
+    "category": "kopi",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Kedai Kopi di Jogja.",
+    "tags": [
+      "Kedai Kopi",
+      "Rating Tinggi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Ailen%20Coffee%20%7C%20Micro%20Roastery%20Yogyakarta",
+    "rating": "4,9 (321)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 8,
+    "name": "Masa Kopi",
+    "category": "kopi",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Kedai Kopi di Jogja.",
+    "tags": [
+      "Kedai Kopi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Masa%20Kopi%20Yogyakarta",
+    "rating": "4,7 (545)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 9,
+    "name": "Yammie Kemetiran",
+    "category": "makan",
+    "area": "kota",
+    "status": "wishlist",
+    "notes": "Restoran Mie di Jogja.",
+    "tags": [
+      "Restoran Mie"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Yammie%20Kemetiran%20Yogyakarta",
+    "rating": "4,7 (181)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 10,
+    "name": "Pizza Home Id - Maguwoharjo",
+    "category": "makan",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Stan Pizza di Jogja.",
+    "tags": [
+      "Stan Pizza",
+      "Rating Tinggi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Pizza%20Home%20Id%20-%20Maguwoharjo%20Yogyakarta",
+    "rating": "4,8 (291)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 11,
+    "name": "Wiratea Spices Bar",
+    "category": "kopi",
+    "area": "kota",
+    "status": "wishlist",
+    "notes": "Kedai Kopi di Jogja.",
+    "tags": [
+      "Kedai Kopi",
+      "Rating Tinggi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Wiratea%20Spices%20Bar%20Yogyakarta",
+    "rating": "4,9 (325)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 12,
+    "name": "Nasi Goreng dan Sop iga Mapela",
+    "category": "makan",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Restoran Nasi Goreng di Jogja.",
+    "tags": [
+      "Restoran Nasi Goreng",
+      "Rating Tinggi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Nasi%20Goreng%20dan%20Sop%20iga%20Mapela%20Yogyakarta",
+    "rating": "4,9 (1.543)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 13,
+    "name": "Ayam Presto Aroemah",
+    "category": "makan",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Restoran Masakan Ayam di Jogja.",
+    "tags": [
+      "Restoran Masakan Ayam",
+      "Rating Tinggi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Ayam%20Presto%20Aroemah%20Yogyakarta",
+    "rating": "4,9 (120)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 14,
+    "name": "Hutan Pinus Mangunan",
+    "category": "wisata",
+    "area": "selatan",
+    "status": "wishlist",
+    "notes": "Pusat Rekreasi di Jogja.",
+    "tags": [
+      "Pusat Rekreasi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Hutan%20Pinus%20Mangunan%20Yogyakarta",
+    "rating": "4,6 (27.498)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 15,
+    "name": "Jl. Tambakboyo",
+    "category": "lainnya",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Pin lokasi di Jogja.",
+    "tags": [],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Jl.%20Tambakboyo%20Yogyakarta",
+    "rating": "",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 16,
+    "name": "Kopi Mas Agus Gentan",
+    "category": "kopi",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Kedai Kopi di Jogja.",
+    "tags": [
+      "Kedai Kopi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Kopi%20Mas%20Agus%20Gentan%20Yogyakarta",
+    "rating": "4,7 (571)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 17,
+    "name": "Pinarak Chotea & Eatery by Parsley",
+    "category": "kopi",
+    "area": "kota",
+    "status": "wishlist",
+    "notes": "Restoran di Jogja.",
+    "tags": [
+      "Restoran",
+      "Rating Tinggi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Pinarak%20Chotea%20%26%20Eatery%20by%20Parsley%20Yogyakarta",
+    "rating": "4,9 (2.175)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 18,
+    "name": "Pesanggrahan Rejawinangun",
+    "category": "wisata",
+    "area": "kota",
+    "status": "wishlist",
+    "notes": "Bangunan Bersejarah di Jogja.",
+    "tags": [
+      "Bangunan Bersejarah"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Pesanggrahan%20Rejawinangun%20Yogyakarta",
+    "rating": "4,5 (6.448)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 19,
+    "name": "Resonansi - Coffee Ramen Burger",
+    "category": "kopi",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Restoran Ramen di Jogja.",
+    "tags": [
+      "Restoran Ramen",
+      "Rating Tinggi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Resonansi%20-%20Coffee%20Ramen%20Burger%20Yogyakarta",
+    "rating": "4,8 (1.257)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 20,
+    "name": "AiCARE THE LABEL",
+    "category": "lainnya",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Toko Aromaterapi di Jogja.",
+    "tags": [
+      "Toko Aromaterapi",
+      "Rating Tinggi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=AiCARE%20THE%20LABEL%20Yogyakarta",
+    "rating": "4,9 (295)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 21,
+    "name": "Roka Ramen",
+    "category": "makan",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Restoran Ramen di Jogja.",
+    "tags": [
+      "Restoran Ramen",
+      "Rating Tinggi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Roka%20Ramen%20Yogyakarta",
+    "rating": "4,8 (10.118)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 22,
+    "name": "Bakmie Bersahadja 77",
+    "category": "makan",
+    "area": "kota",
+    "status": "wishlist",
+    "notes": "Catatan Google Maps: Tutup sementara — cek jam buka dulu sebelum ke sini.",
+    "tags": [
+      "Tutup Sementara"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Bakmie%20Bersahadja%2077%20Yogyakarta",
+    "rating": "4,5 (676)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 23,
+    "name": "Kaktus Coffee Place",
+    "category": "kopi",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Kedai Kopi di Jogja.",
+    "tags": [
+      "Kedai Kopi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Kaktus%20Coffee%20Place%20Yogyakarta",
+    "rating": "4,7 (4.005)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 24,
+    "name": "Sakura Mochi Adisucipto",
+    "category": "nongkrong",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Toko Roti di Jogja.",
+    "tags": [
+      "Toko Roti",
+      "Rating Tinggi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Sakura%20Mochi%20Adisucipto%20Yogyakarta",
+    "rating": "5,0 (294)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 25,
+    "name": "Lokanusa Kotagede",
+    "category": "makan",
+    "area": "kota",
+    "status": "wishlist",
+    "notes": "Restoran Jawa Tengah di Jogja.",
+    "tags": [
+      "Restoran Jawa Tengah",
+      "Rating Tinggi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Lokanusa%20Kotagede%20Yogyakarta",
+    "rating": "4,8 (751)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 26,
+    "name": "Kaimana kopi",
+    "category": "kopi",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Kedai Kopi di Jogja.",
+    "tags": [
+      "Kedai Kopi",
+      "Rating Tinggi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Kaimana%20kopi%20Yogyakarta",
+    "rating": "4,9 (540)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 27,
+    "name": "Teasaurus | Tea, Onigiri, and Sweets",
+    "category": "kopi",
+    "area": "kota",
+    "status": "wishlist",
+    "notes": "Kedai Teh Tradisional di Jogja.",
+    "tags": [
+      "Kedai Teh Tradisional",
+      "Rating Tinggi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Teasaurus%20%7C%20Tea%2C%20Onigiri%2C%20and%20Sweets%20Yogyakarta",
+    "rating": "4,8 (292)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 28,
+    "name": "ARAH Coffee Pandawa",
+    "category": "kopi",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Kedai Kopi di Jogja.",
+    "tags": [
+      "Kedai Kopi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=ARAH%20Coffee%20Pandawa%20Yogyakarta",
+    "rating": "4,6 (1.536)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 29,
+    "name": "Sender Coffee // Mario's Personal Space",
+    "category": "kopi",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Kedai Kopi di Jogja.",
+    "tags": [
+      "Kedai Kopi",
+      "Rating Tinggi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Sender%20Coffee%20%2F%2F%20Mario's%20Personal%20Space%20Yogyakarta",
+    "rating": "4,8 (713)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 30,
+    "name": "COSAN - Demangan",
+    "category": "kopi",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Kedai Kopi di Jogja.",
+    "tags": [
+      "Kedai Kopi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=COSAN%20-%20Demangan%20Yogyakarta",
+    "rating": "4,4 (1.064)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 31,
+    "name": "Tentrem Bumi Coffee",
+    "category": "kopi",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Kedai Kopi di Jogja.",
+    "tags": [
+      "Kedai Kopi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Tentrem%20Bumi%20Coffee%20Yogyakarta",
+    "rating": "4,5 (991)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 32,
+    "name": "PASAR KRANGGAN YOGYAKARTA",
+    "category": "wisata",
+    "area": "kota",
+    "status": "wishlist",
+    "notes": "Pasar di Jogja.",
+    "tags": [
+      "Pasar"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=PASAR%20KRANGGAN%20YOGYAKARTA%20Yogyakarta",
+    "rating": "4,5 (7.384)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 33,
+    "name": "Giorno's Pizzeria | Halal Italian Pizza",
+    "category": "makan",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Restoran Italia di Jogja.",
+    "tags": [
+      "Restoran Italia"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Giorno's%20Pizzeria%20%7C%20Halal%20Italian%20Pizza%20Yogyakarta",
+    "rating": "4,7 (1.670)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 34,
+    "name": "Bakso Urat Arema Soringin",
+    "category": "makan",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Restoran Bakso di Jogja.",
+    "tags": [
+      "Restoran Bakso"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Bakso%20Urat%20Arema%20Soringin%20Yogyakarta",
+    "rating": "4,5 (1.223)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 35,
+    "name": "Warung Mekar Jaya",
+    "category": "makan",
+    "area": "kota",
+    "status": "wishlist",
+    "notes": "Warung nasi di Jogja.",
+    "tags": [
+      "Warung nasi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Warung%20Mekar%20Jaya%20Yogyakarta",
+    "rating": "4,3 (959)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 36,
+    "name": "Mie Bonafide Kota Baru",
+    "category": "makan",
+    "area": "kota",
+    "status": "wishlist",
+    "notes": "Restoran Mie di Jogja.",
+    "tags": [
+      "Restoran Mie"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Mie%20Bonafide%20Kota%20Baru%20Yogyakarta",
+    "rating": "4,4 (2.356)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 37,
+    "name": "WM MAKMUR - Wahid Hasyim",
+    "category": "makan",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Warung nasi di Jogja.",
+    "tags": [
+      "Warung nasi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=WM%20MAKMUR%20-%20Wahid%20Hasyim%20Yogyakarta",
+    "rating": "4,0 (269)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 38,
+    "name": "Ayam Mertua Sutomo",
+    "category": "makan",
+    "area": "kota",
+    "status": "wishlist",
+    "notes": "Restoran Hidangan Ayam di Jogja.",
+    "tags": [
+      "Restoran Hidangan Ayam"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Ayam%20Mertua%20Sutomo%20Yogyakarta",
+    "rating": "4,4 (254)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 39,
+    "name": "Nanamia Pizzeria (North Area)",
+    "category": "makan",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Restoran Italia di Jogja.",
+    "tags": [
+      "Restoran Italia"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Nanamia%20Pizzeria%20(North%20Area)%20Yogyakarta",
+    "rating": "4,7 (5.465)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 40,
+    "name": "Nabe Coffee Demangan",
+    "category": "kopi",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Kedai Kopi di Jogja.",
+    "tags": [
+      "Kedai Kopi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Nabe%20Coffee%20Demangan%20Yogyakarta",
+    "rating": "4,5 (291)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 41,
+    "name": "Hayati Coffee Roaster",
+    "category": "kopi",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Kedai Kopi di Jogja.",
+    "tags": [
+      "Kedai Kopi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Hayati%20Coffee%20Roaster%20Yogyakarta",
+    "rating": "4,6 (3.334)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 42,
+    "name": "DOU Bakes - Sweets - Coffee",
+    "category": "kopi",
+    "area": "kota",
+    "status": "wishlist",
+    "notes": "Kafe di Jogja.",
+    "tags": [
+      "Kafe",
+      "Rating Tinggi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=DOU%20Bakes%20-%20Sweets%20-%20Coffee%20Yogyakarta",
+    "rating": "4,8 (1.457)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 43,
+    "name": "Warung Makassar Daeng Tutu",
+    "category": "makan",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Restoran Sulawesi Selatan di Jogja.",
+    "tags": [
+      "Restoran Sulawesi Selatan"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Warung%20Makassar%20Daeng%20Tutu%20Yogyakarta",
+    "rating": "4,7 (459)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 44,
+    "name": "Coto \"La-Capila\"",
+    "category": "makan",
+    "area": "kota",
+    "status": "wishlist",
+    "notes": "Restoran Sulawesi Selatan di Jogja.",
+    "tags": [
+      "Restoran Sulawesi Selatan"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Coto%20%22La-Capila%22%20Yogyakarta",
+    "rating": "4,6 (2.738)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 45,
+    "name": "Torte Coffee Demangan",
+    "category": "kopi",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Kedai Kopi di Jogja.",
+    "tags": [
+      "Kedai Kopi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Torte%20Coffee%20Demangan%20Yogyakarta",
+    "rating": "4,3 (102)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 46,
+    "name": "Depot Tunas Mekar",
+    "category": "makan",
+    "area": "kota",
+    "status": "wishlist",
+    "notes": "Restoran Indonesia di Jogja.",
+    "tags": [
+      "Restoran Indonesia"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Depot%20Tunas%20Mekar%20Yogyakarta",
+    "rating": "4,1 (210)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 47,
+    "name": "Tuumis Indonesian and Asian Cuisine Seturan",
+    "category": "makan",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Restoran Indonesia di Jogja.",
+    "tags": [
+      "Restoran Indonesia"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Tuumis%20Indonesian%20and%20Asian%20Cuisine%20Seturan%20Yogyakarta",
+    "rating": "4,2 (483)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 48,
+    "name": "Berdikari Book and Coffee (Rumah Berdikari)",
+    "category": "kopi",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Toko Buku di Jogja.",
+    "tags": [
+      "Toko Buku",
+      "Rating Tinggi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Berdikari%20Book%20and%20Coffee%20(Rumah%20Berdikari)%20Yogyakarta",
+    "rating": "4,8 (1.198)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 49,
+    "name": "Solusi Buku",
+    "category": "lainnya",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Toko Buku di Jogja.",
+    "tags": [
+      "Toko Buku",
+      "Rating Tinggi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Solusi%20Buku%20Yogyakarta",
+    "rating": "4,8 (754)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 50,
+    "name": "Belle.Homestore (Supplier Piring Keramik Hotel)",
+    "category": "lainnya",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Grosir Perlengkapan Rumah Tangga di Jogja.",
+    "tags": [
+      "Grosir Perlengkapan Rumah Tangga",
+      "Rating Tinggi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Belle.Homestore%20(Supplier%20Piring%20Keramik%20Hotel)%20Yogyakarta",
+    "rating": "4,9 (39)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 51,
+    "name": "Plunyon Kalikuning",
+    "category": "wisata",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Tujuan Wisata di Jogja.",
+    "tags": [
+      "Tujuan Wisata"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Plunyon%20Kalikuning%20Yogyakarta",
+    "rating": "4,6 (4.231)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 52,
+    "name": "Lamaknyoo",
+    "category": "makan",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Warung nasi di Jogja.",
+    "tags": [
+      "Warung nasi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Lamaknyoo%20Yogyakarta",
+    "rating": "4,5 (566)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 53,
+    "name": "Almaz Fried Chicken - Sultan Agung Jogja",
+    "category": "makan",
+    "area": "kota",
+    "status": "wishlist",
+    "notes": "Restoran cepat saji di Jogja.",
+    "tags": [
+      "Restoran cepat saji"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Almaz%20Fried%20Chicken%20-%20Sultan%20Agung%20Jogja%20Yogyakarta",
+    "rating": "4,6 (617)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 54,
+    "name": "MAKMUR Chicken & Soda",
+    "category": "makan",
+    "area": "kota",
+    "status": "wishlist",
+    "notes": "Restoran Hamburger di Jogja.",
+    "tags": [
+      "Restoran Hamburger"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=MAKMUR%20Chicken%20%26%20Soda%20Yogyakarta",
+    "rating": "4,7 (1.443)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 55,
+    "name": "Serodja Prawirotaman",
+    "category": "makan",
+    "area": "kota",
+    "status": "wishlist",
+    "notes": "Restoran Asia di Jogja.",
+    "tags": [
+      "Restoran Asia"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Serodja%20Prawirotaman%20Yogyakarta",
+    "rating": "4,7 (1.972)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 56,
+    "name": "Rumkul Ateeya",
+    "category": "makan",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Restoran Timur Tengah di Jogja.",
+    "tags": [
+      "Restoran Timur Tengah"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Rumkul%20Ateeya%20Yogyakarta",
+    "rating": "4,6 (1.395)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 57,
+    "name": "Wake Up Saam",
+    "category": "makan",
+    "area": "kota",
+    "status": "wishlist",
+    "notes": "Kedai Sarapan di Jogja.",
+    "tags": [
+      "Kedai Sarapan"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Wake%20Up%20Saam%20Yogyakarta",
+    "rating": "4,6 (264)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 58,
+    "name": "Soto Sop Daging Sapi dan Pecel Mbak Nunung",
+    "category": "makan",
+    "area": "kota",
+    "status": "wishlist",
+    "notes": "Restoran soto di Jogja.",
+    "tags": [
+      "Restoran soto"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Soto%20Sop%20Daging%20Sapi%20dan%20Pecel%20Mbak%20Nunung%20Yogyakarta",
+    "rating": "4,6 (842)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 59,
+    "name": "Golden Geisha Ramen",
+    "category": "makan",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Restoran Ramen di Jogja.",
+    "tags": [
+      "Restoran Ramen"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Golden%20Geisha%20Ramen%20Yogyakarta",
+    "rating": "4,7 (4.933)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 60,
+    "name": "Little Tiam | Deresan",
+    "category": "kopi",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Kedai Kopi di Jogja.",
+    "tags": [
+      "Kedai Kopi",
+      "Rating Tinggi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Little%20Tiam%20%7C%20Deresan%20Yogyakarta",
+    "rating": "4,9 (2.307)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 61,
+    "name": "Shokudou Japan Night Food Market",
+    "category": "makan",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Catatan Google Maps: Tutup sementara — cek jam buka dulu sebelum ke sini.",
+    "tags": [
+      "Tutup Sementara"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Shokudou%20Japan%20Night%20Food%20Market%20Yogyakarta",
+    "rating": "4,6 (451)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 62,
+    "name": "Cinema Bakery",
+    "category": "nongkrong",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Toko Roti di Jogja.",
+    "tags": [
+      "Toko Roti"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Cinema%20Bakery%20Yogyakarta",
+    "rating": "4,5 (4.064)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 63,
+    "name": "Wagokoro Jakal",
+    "category": "makan",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Restoran Barat Ala Jepang di Jogja.",
+    "tags": [
+      "Restoran Barat Ala Jepang"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Wagokoro%20Jakal%20Yogyakarta",
+    "rating": "4,7 (439)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 64,
+    "name": "LOS CIKEN - Selokan Mataram",
+    "category": "makan",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Restoran Masakan Ayam di Jogja.",
+    "tags": [
+      "Restoran Masakan Ayam"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=LOS%20CIKEN%20-%20Selokan%20Mataram%20Yogyakarta",
+    "rating": "4,3 (165)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 65,
+    "name": "Bakmi Serangkai Yogyakarta",
+    "category": "makan",
+    "area": "kota",
+    "status": "wishlist",
+    "notes": "Restoran Mie di Jogja.",
+    "tags": [
+      "Restoran Mie"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Bakmi%20Serangkai%20Yogyakarta%20Yogyakarta",
+    "rating": "4,7 (285)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 66,
+    "name": "Hou Ji Tea Brewer",
+    "category": "kopi",
+    "area": "kota",
+    "status": "wishlist",
+    "notes": "Kafe di Jogja.",
+    "tags": [
+      "Kafe"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Hou%20Ji%20Tea%20Brewer%20Yogyakarta",
+    "rating": "4,6 (718)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 67,
+    "name": "SÉNA - kopi & pâtisserie",
+    "category": "kopi",
+    "area": "kota",
+    "status": "wishlist",
+    "notes": "Kafe di Jogja.",
+    "tags": [
+      "Kafe",
+      "Rating Tinggi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=S%C3%89NA%20-%20kopi%20%26%20p%C3%A2tisserie%20Yogyakarta",
+    "rating": "4,8 (1.137)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 68,
+    "name": "Rahayu Roastery",
+    "category": "kopi",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Tempat penyangraian kopi di Jogja.",
+    "tags": [
+      "Tempat penyangraian kopi",
+      "Rating Tinggi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Rahayu%20Roastery%20Yogyakarta",
+    "rating": "4,8 (187)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 69,
+    "name": "Kedai kopi Sebelah Rumah",
+    "category": "kopi",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Kedai Kopi di Jogja.",
+    "tags": [
+      "Kedai Kopi",
+      "Rating Tinggi"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Kedai%20kopi%20Sebelah%20Rumah%20Yogyakarta",
+    "rating": "5,0 (55)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  },
+  {
+    "id": 70,
+    "name": "Impact Motor",
+    "category": "lainnya",
+    "area": "utara",
+    "status": "wishlist",
+    "notes": "Bengkel Sepeda Motor di Jogja.",
+    "tags": [
+      "Bengkel Sepeda Motor"
+    ],
+    "recommended_by": "Google Maps List · Jogja",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Impact%20Motor%20Yogyakarta",
+    "rating": "4,6 (101)",
+    "lat": null,
+    "lng": null,
+    "price_range": ""
+  }
+]
